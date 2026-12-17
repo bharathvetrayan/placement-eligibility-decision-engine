@@ -1,7 +1,7 @@
 public class BacklogRule extends EligibilityRule {
     @Override
     public String getRuleName() {
-        return "Backlog          : ";
+        return "Backlog           : ";
     }
 
     @Override
